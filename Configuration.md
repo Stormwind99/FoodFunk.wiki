@@ -35,7 +35,7 @@ The above configuration menus modify the foodfunk.cfg file, which you can also m
 Since the mod injects any missing default configuration items in the Rotting config, don't delete any default entries - instead only change their values.
 
 `
-   ##########################################################################################################
+    ##########################################################################################################
     # rotting
     #--------------------------------------------------------------------------------------------------------#
     # Set rot days and id for items.
