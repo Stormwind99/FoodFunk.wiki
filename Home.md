@@ -1,6 +1,6 @@
 Welcome to the FoodFunk wiki!
 
-Please refer to the page listing on the right side of the page.
+Please refer to the sidebar for contents.
 
 ## Introduction
 
