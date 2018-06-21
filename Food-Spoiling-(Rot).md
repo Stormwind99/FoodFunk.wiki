@@ -9,4 +9,4 @@ Most food will spoil in about 7 days (with the default mod settings), so don't g
 
 This mod will also keep track of rotting items within inventories from other mods so there is no easy way to cheat your way around it. For better ways of preserving your food look into making [Eskys](Esky) and [Freezers](Freezer).
 
-TODO unimplemented: Rotten food isn't completely useless though, in most cases it is worthwhile to make yourself a [Composting bin](Composting-bin).   Rot can be used as a bonemeal substitute or as a crafting ingredient to make dirt, mycelium or slime balls. If you're feeling really desperate, then you can still eat it for half a hunger "shank".
+TODO unimplemented: Rotten food isn't completely useless though, in most cases it is worthwhile to make yourself a [composting bin](Composting-bin).   Rot can be used as a bonemeal substitute or as a crafting ingredient to make dirt, mycelium or slime balls. If you're feeling really desperate, then you can still eat it for half a hunger "shank".
