@@ -2,7 +2,7 @@ Welcome to the FoodFunk wiki!
 
 Please refer to the page listing on the right side of the page.
 
-# Introduction
+## Introduction
 
 What is that funky smell in my backpack? Food spoils over time. Any item can be configured to rot.
 
