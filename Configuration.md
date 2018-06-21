@@ -1,3 +1,5 @@
+The mod come pre-configured with default settings - configuration is only needed if you want to customize a setting.
+
 ## Config menu
 
 ![Config menu](https://github.com/Stormwind99/FoodFunk/raw/master/src/resources/screenshots/config-top.png)
@@ -25,3 +27,67 @@
 
 * Left column - the item id for the rot setting.   The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
 * Right column - the item id into which to rot.  A blank string means the item will rot into nothing (assuming it is configured to rot in the Days to Rot config).
+
+## foodfunk.cfg
+
+The above configuration menus modify the foodfunk.cfg file, which you can also modify outside of Minecraft.  Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the config file.
+
+Since the mod injects any missing default configuration items in the Rotting config, don't delete any default entries - instead only change their values.
+
+`
+   ##########################################################################################################
+    # rotting
+    #--------------------------------------------------------------------------------------------------------#
+    # Set rot days and id for items.
+    ##########################################################################################################
+
+    rotting {
+
+        ##########################################################################################################
+        # days to rot
+        #--------------------------------------------------------------------------------------------------------#
+        # Set this to -1 to disable rotting on this item.
+        ##########################################################################################################
+
+        "days to rot" {
+            I:"foodfunk:rotten_food"=-1
+            I:"minecraft:beef"=7
+            I:"minecraft:chicken"=7
+            I:"minecraft:cooked_beef"=7
+            I:"minecraft:cooked_chicken"=7
+            I:"minecraft:cooked_fish"=7
+            I:"minecraft:cooked_porkchop"=7
+            I:"minecraft:fermented_spider_eye"=7
+            I:"minecraft:fish"=7
+            I:"minecraft:food"=7
+            I:"minecraft:milk_bucket"=7
+            I:"minecraft:porkchop"=7
+            I:"minecraft:rotten_flesh"=-1
+            I:"minecraft:spider_eye"=7
+        }
+
+        ##########################################################################################################
+        # rotten id
+        #--------------------------------------------------------------------------------------------------------#
+        # Set blank to rot into nothing
+        ##########################################################################################################
+
+        "rotten id" {
+            S:"foodfunk:rotten_food"=
+            S:"minecraft:beef"=minecraft:rotten_flesh
+            S:"minecraft:chicken"=minecraft:rotten_flesh
+            S:"minecraft:cooked_beef"=minecraft:rotten_flesh
+            S:"minecraft:cooked_chicken"=minecraft:rotten_flesh
+            S:"minecraft:cooked_fish"=minecraft:rotten_flesh
+            S:"minecraft:cooked_porkchop"=minecraft:rotten_flesh
+            S:"minecraft:fermented_spider_eye"=minecraft:rotten_flesh
+            S:"minecraft:fish"=minecraft:rotten_flesh
+            S:"minecraft:food"=foodfunk:rotten_food
+            S:"minecraft:milk_bucket"=foodfunk:spoiled_milk
+            S:"minecraft:porkchop"=minecraft:rotten_flesh
+            S:"minecraft:rotten_flesh"=
+            S:"minecraft:spider_eye"=minecraft:fermented_spider_eye
+        }
+
+    }
+`
