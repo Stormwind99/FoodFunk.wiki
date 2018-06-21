@@ -30,9 +30,11 @@ The mod come pre-configured with default settings - configuration is only needed
 
 ## foodfunk.cfg
 
-The above configuration menus modify the foodfunk.cfg file, which you can also modify outside of Minecraft.  Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the config file.
+The above configuration menus modify the foodfunk.cfg file, which you can also modify outside of Minecraft.  
 
 Since the mod injects any missing default configuration items in the Rotting config, don't delete any default entries - instead only change their values.
+
+Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the config file.  Add a new entry by adding an I (integer) entry to "days to rot" and an S (string) entry to "rotten id".
 
 <pre> 
     ##########################################################################################################
