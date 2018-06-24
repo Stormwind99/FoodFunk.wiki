@@ -1,5 +1,3 @@
-Welcome to the FoodFunk wiki!
-
 Please refer to the sidebar for contents.
 
 ## Introduction
