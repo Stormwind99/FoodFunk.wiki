@@ -24,9 +24,9 @@ Preserving container defaults are included for the following mods:
 ![Days to rot config](https://github.com/Stormwind99/FoodFunk/raw/master/src/resources/screenshots/config-days-to-rot.png)
 
 * Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the rot setting.  
-   * The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
-   * Metadata specifiers are supported.  For example, "minecraft:dye@4" matches Lapis Lazuli
-   * Forge ore dictionary names are supported.  For example, "record" matches all music record items.
+   * The special 'minecraft:food' entry will apply to all food (ItemFood instances) that aren't matched by another entry.
+   * Metadata specifiers are supported.  For example, 'minecraft:dye@4' matches Lapis Lazuli
+   * Forge ore dictionary names are supported.  For example, 'record' matches all music record items.
 * Right column - The number of days the item takes to rot.  A value of -1 disables rot for that item.
 
 ## Rotten id config
