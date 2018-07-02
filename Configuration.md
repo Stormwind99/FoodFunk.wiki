@@ -18,15 +18,24 @@ The mod come pre-configured with default settings - configuration is only needed
 
 ![Days to rot config](https://github.com/Stormwind99/FoodFunk/raw/master/src/resources/screenshots/config-days-to-rot.png)
 
-* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the rot setting.   The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
+* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the rot setting.  
+   * The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
+   * Metadata specifiers are supported.  For example, "minecraft:dye@4" matches Lapis Lazuli
+   * Forge ore dictionary names are supported.  For example, "record" matches all music record items.
 * Right column - The number of days the item takes to rot.  A value of -1 disables rot for that item.
 
 ## Rotten id config
 
 ![Rotten id config](https://github.com/Stormwind99/FoodFunk/raw/master/src/resources/screenshots/config-rotten-id.png)
 
-* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the rot setting.   The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
-* Right column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) into which to rot.  A blank string means the item will rot into nothing (assuming it is configured to rot in the Days to Rot config).
+* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the rot setting.  
+   * The special "minecraft:food" entry will apply to all food (ItemFood instances) that aren't matched by another entry.
+   * Metadata specifiers are supported.  For example, "minecraft:dye@4" matches Lapis Lazuli.
+   * Forge ore dictionary names are supported.  For example, "record" matches all records.
+* Right column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) into which to rot.
+   * A blank string means the item will rot into nothing (assuming it is configured to rot in the Days to Rot config).
+   * Metadata specifiers are supported.  For example, "minecraft:dye@4" matches Lapis Lazuli.
+   * Forge ore dictionary names are supported.  A random item will be chosen for ore dictionary entries with multiple registrations.  For example, "record" will result in a random music record item.
 
 ## foodfunk.cfg
 
@@ -35,6 +44,8 @@ The above configuration menus modify the foodfunk.cfg file, which you can also m
 Since the mod injects any missing default configuration items in the Rotting config, don't delete any default entries - instead only change their values.
 
 Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the config file.  Add a new entry by adding an I (integer) entry to "days to rot" and an S (string) entry to "rotten id".
+
+### Example config file
 
 <pre> 
     ##########################################################################################################
