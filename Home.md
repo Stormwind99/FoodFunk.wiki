@@ -9,6 +9,8 @@ What is that funky smell in my backpack? Food spoils over time. Any item can be 
 * Any item from any mod can be [specified](Configuration), and specifiers include support for metadata and ore dictionary names.
 * Default [configuration](Configuration) entries support vanilla Minecraft and [other food mods](Compatibility). 
 
+## Screenshots
+
 ![Rot tooltip](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/tooltip.png)
 ![Freezer and Esky](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/coldchests.png)
 
