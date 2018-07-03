@@ -13,11 +13,3 @@ What is that funky smell in my backpack? Food spoils over time unless preserved.
 
 ![Rot tooltip](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/tooltip.png)
 ![Freezer and Esky](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/coldchests.png)
-
-## Credits
-
-* Stormwind99 - author
-* Funwayguy, GenDeathrow, thislooksfun, TimbuckTato - authors of [EnviroMine](https://minecraft.curseforge.com/projects/enviromine)
-   * Inspired by the food rot feature - thanks to the authors!
-   * Some item and block textures, text, and code snippets 
-   * If you want food rot for 1.7.10 or earlier, consider [EnviroMine](https://minecraft.curseforge.com/projects/enviromine) - it's lots of fun!
