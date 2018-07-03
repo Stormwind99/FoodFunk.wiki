@@ -2,7 +2,7 @@ As if surviving wasn't hard enough, now your food can spoil too. That's right, f
 
 ![Rot tooltip](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/tooltip.png)
 
-Most food will spoil in about 7 days (with the default mod settings), so don't gather more than you can eat. Meat items such as pork, beef, chicken, and fish, whether raw or cooked, will rot into rotten flesh, buckets of milk will rot into spoiled milk, while everything else edible (including anything edible from other mods) will rot into rotten food. 
+Most food will spoil in about 7 days (with the default mod settings), so don't gather more than you can eat (unless you can preserve it in cold storage). Meat items such as pork, beef, chicken, and fish, whether raw or cooked, will rot into rotten flesh, buckets of milk will rot into spoiled milk, while everything else edible (including anything edible from other mods) will rot into rotten food. 
 
 ![Rot](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/rot.png)
 ![Spoiled milk](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/spoiled-milk.png)
