@@ -61,4 +61,4 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 The above configuration menus modify the [foodfunk.cfg](Configuration-file) file, which you can also modify outside of Minecraft.
 
-Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the [configuration file](Configuration-file).
+Due to a limitation in Forge's configuration GUI system, adding new entries requires editing the [configuration file](Configuration-file) and can't be done via the GUI.
