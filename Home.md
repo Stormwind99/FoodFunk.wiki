@@ -4,7 +4,7 @@ Please refer to the sidebar for contents.
 
 What is that funky smell in my backpack? Food spoils over time. Any item can be configured to rot.
 
-* Make any item [rot](Food-Spoiling-(Rot)) into any other item (or none at all) over a specified time (via [configuration](Configuration)).
+* Food [rots](Food-Spoiling-(Rot) over time.  Make any item [rot](Food-Spoiling-(Rot)) into any other item (or none at all) over a specified time (via [configuration](Configuration)).
 * Preserving containers (the [Esky](Esky) and [Freezer](Freezer)) slow or stop rot a specified amount.  Add more via [configuration](Configuration).
 * Any item from any mod can be [configuration](Configuration), and specifiers include support for metadata and ore dictionary names.
 * Default [configuration](Configuration) entries support vanilla Minecraft and [other food mods](Compatibility). 
