@@ -7,11 +7,3 @@ Due to a limitation in Forge's configuration GUI system, adding new entries requ
 ### Example config file
 
 See [foodfunk.cfg](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg)
-
-<iframe src="https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg">
-Example
-</iframe>
-
-<figure class="video_container">
-  <iframe src="https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg"></iframe>
-</figure>
