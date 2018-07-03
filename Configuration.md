@@ -1,6 +1,6 @@
 The mod come pre-configured with default settings - so configuration is only needed if you want to customize a setting or to add support for another mod's items.
 
-Preserving container defaults are included for the following mods:
+In addition to the [Esky](Esky) and [Freezer](Freezer), preserving container defaults are included for the following mods:
  * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads)
  * [MrCrayfish's Furniture Mod](https://minecraft.curseforge.com/projects/mrcrayfish-furniture-mod)
  * If you find more mods with appropriate items, create an [issue](https://github.com/Stormwind99/FoodFunk/issues) with the item ids and I'll add them to the defaults. 
