@@ -19,5 +19,5 @@ What is that funky smell in my backpack? Food spoils over time. Any item can be 
 * Stormwind99 - author
 * Funwayguy, GenDeathrow, thislooksfun, TimbuckTato - authors of [EnviroMine](https://minecraft.curseforge.com/projects/enviromine)
    * Inspired by the food rot feature - thanks to the authors!
-   * Some item and block textures and text and code snippets 
+   * Some item and block textures, text, and code snippets 
    * If you want food rot for 1.7.10 or earlier, consider [EnviroMine](https://minecraft.curseforge.com/projects/enviromine) - it's lots of fun!
