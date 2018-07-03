@@ -10,3 +10,4 @@
 * [Configuration](Configuration)
   * [Configuration file](Configuration-file)
 * [Compatibility](Compatibility)
+* [Credits](Credits)
