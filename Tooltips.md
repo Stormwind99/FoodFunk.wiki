@@ -25,5 +25,5 @@ You may see the following tooltips in other circumstances (and may appear more o
    * (Technically this means the item has reached end of lifetime but a periodic tick has not transformed it into the rotten item yet.)
 * Preserved tooltip - the item no longer rots.
 * Debug tooltip
-   * "Date x Time y" - the item has a lifetime of y ticks, and x is the timestamp used to calculate age (the creation time plus any preserved time).
+   * "Date x Time y" - the item has a lifetime of y ticks, and x is the fresh timestamp (the creation time plus any preserved time) used to calculate age.
    * "When a / b" - a is the current timestamp in ticks, and the item will rot at timestamp b.
