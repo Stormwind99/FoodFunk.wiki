@@ -10,4 +10,4 @@ See [foodfunk.cfg](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master
 
 [[https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg]]
 
-[[https://github.com/Stormwind99/FoodFunk/blob/master/other/configuration/foodfunk.cfg|alt=Example]]
+[[https://github.com/Stormwind99/FoodFunk/blob/master/other/configuration/foodfunk.cfg]]
