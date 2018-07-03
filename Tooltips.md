@@ -11,7 +11,7 @@ A preserving container will slow or stop the item rot, making the above informat
 
 ## Fresh tooltip
 
-![Fresh tooltip](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/fresh.png)
+![Fresh tooltip](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/tooltip-fresh.png)
 
 This tooltip appears on items in the crafting grid result section (and may appear if other mods have incompatibilities with this mod).
 
