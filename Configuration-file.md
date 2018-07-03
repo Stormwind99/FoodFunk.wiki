@@ -1,4 +1,4 @@
-The [configuration menus](Configuration) modify the [foodfunk.cfg](foodfunk.cfg) file, which you can also modify outside of Minecraft.  
+The [configuration menus](Configuration) modify the file, which you can also modify outside of Minecraft.  
 
 Since the mod injects any missing default configuration items in the Rotting config, don't delete any default entries - instead only change their values.
 
