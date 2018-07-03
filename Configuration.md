@@ -13,7 +13,11 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 ![Preserving config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving.png)
 
-TODO
+* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the setting.  
+   * The special `minecraft:food` entry will apply to all food (ItemFood instances) that aren't matched by another entry.
+   * Metadata specifiers are supported.  For example, `minecraft:dye@4` matches Lapis Lazuli
+   * Forge ore dictionary names are supported.  For example, `record` matches all music record items.
+* Right column - the preserving ratio of the container.  Contents will rot normally at 0, half speed at 50, and never at 100.
 
 ## Rotting config
 
@@ -49,7 +53,8 @@ TODO
 
 ![Debug config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-debug.png)
 
-TODO
+* Debug mode - Enable debug features on this menu and display extra debug info.
+* Rot time multiplier - Speed or slow all rot. < 1 is faster, > 1 is slower.
 
 # Configuration file
 
