@@ -5,7 +5,13 @@ The mod come pre-configured with default settings - so configuration is only nee
 ![Config menu](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-top.png)
 
 * "Enable item rot" - true enabled item rot, false disables rot
+* "preserving" - configure preserving container properties
 * "rotting" - configure item rot properties
+* "debug" - configure debug settings
+
+## Preserving config
+
+TODO
 
 ## Rotting config
 
@@ -36,5 +42,11 @@ The mod come pre-configured with default settings - so configuration is only nee
    * A blank string means the item will rot into nothing (assuming it is configured to rot in the Days to Rot config).
    * Metadata specifiers are supported.  For example, `minecraft:dye@4` matches Lapis Lazuli.
    * Forge ore dictionary names are supported.  A random item will be chosen for ore dictionary entries with multiple registrations.  For example, `record` will result in a random music record item.
+
+## Debug config
+
+TODO
+
+# Configuration file
 
 The above configuration menus modify the [foodfunk.cfg](Configuration-file) file, which you can also modify outside of Minecraft.
