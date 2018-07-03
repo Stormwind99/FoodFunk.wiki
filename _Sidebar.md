@@ -1,5 +1,6 @@
 * [Home](https://github.com/Stormwind99/FoodFunk/wiki)
 * [Food Spoiling (Rot)](Food-Spoiling-(Rot))
+  * [Tooltips](Tooltips)
 * Items, Blocks, and Recipes
   * [Rotten food](Rotten-food)
   * [Spoiled milk](Spoiled-milk)
