@@ -4,6 +4,10 @@ Please refer to the sidebar for contents.
 
 What is that funky smell in my backpack? Food spoils over time. Any item can be configured to rot.
 
+* Configuration supports making any item rot into any other item (or none at all) over a configurable time, and specifying preserving containers that slow or stop rot a configurable amount.
+* Any item from any mod can be specified, and specifiers include support for metadata and ore dictionary names.
+* Default configuration entries support vanilla Minecraft and other food mods. 
+
 ![Rot tooltip](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/tooltip.png)
 ![Freezer and Esky](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/screenshots/coldchests.png)
 
