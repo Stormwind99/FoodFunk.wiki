@@ -12,6 +12,7 @@ The mod come pre-configured with default settings - so configuration is only nee
 ## Preserving config
 
 ![Preserving config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving.png)
+![Preserving ratio config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving-ratio.png)
 
 * Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the setting.  
    * The special `minecraft:food` entry will apply to all food (ItemFood instances) that aren't matched by another entry.
