@@ -1,4 +1,4 @@
-Please refer to the sidebar for contents.
+Please refer to the sidebar for contents regarding this Minecraft mod.
 
 ## Introduction
 
