@@ -11,6 +11,8 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 ## Preserving config
 
+![Preserving config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving.png)
+
 TODO
 
 ## Rotting config
@@ -44,6 +46,8 @@ TODO
    * Forge ore dictionary names are supported.  A random item will be chosen for ore dictionary entries with multiple registrations.  For example, `record` will result in a random music record item.
 
 ## Debug config
+
+![Debug config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-debug.png)
 
 TODO
 
