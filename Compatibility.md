@@ -1,3 +1,5 @@
+The `minecraft:food` [specifier](Configuration) catches all food items from every mod tested - but you can add any missed items to the configuration
+
 In addition to the included [Esky](Esky) and [Freezer](Freezer), preserving container defaults are included for the following mods:
  * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads)
  * [MrCrayfish's Furniture Mod](https://minecraft.curseforge.com/projects/mrcrayfish-furniture-mod)
