@@ -53,7 +53,7 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 ![Debug config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-debug.png)
 
-* Debug mode - Enable debug features on this menu and display extra debug info.
+* Debug mode - Enable debug features on this menu and display extra debug info (including advanced tooltips).
 * Rot time multiplier - Speed or slow all rot. < 1 is faster, > 1 is slower.
 
 # Configuration file
