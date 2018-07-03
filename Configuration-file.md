@@ -6,8 +6,4 @@ Due to a limitation in Forge's configuration GUI system, adding new entries requ
 
 ### Example config file
 
-See [foodfunk.cfg](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg)
-
-[[https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg]]
-
-[[https://github.com/Stormwind99/FoodFunk/blob/master/other/configuration/foodfunk.cfg]]
+See the example [foodfunk.cfg](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg)
