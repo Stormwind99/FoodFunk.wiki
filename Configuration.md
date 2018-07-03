@@ -37,4 +37,4 @@ The mod come pre-configured with default settings - so configuration is only nee
    * Metadata specifiers are supported.  For example, `minecraft:dye@4` matches Lapis Lazuli.
    * Forge ore dictionary names are supported.  A random item will be chosen for ore dictionary entries with multiple registrations.  For example, `record` will result in a random music record item.
 
-The above configuration menus modify the [foodfunk.cfg](foodfunk.cfg) file, which you can also modify outside of Minecraft.
+The above configuration menus modify the [foodfunk.cfg](Configuration-file) file, which you can also modify outside of Minecraft.
