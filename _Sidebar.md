@@ -7,3 +7,4 @@
   * [Freezer](Freezer)
   * [Composting bin](Composting-bin)
 * [Configuration](Configuration)
+* [Compatibility](Compatibility)
