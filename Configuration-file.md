@@ -11,3 +11,7 @@ See [foodfunk.cfg](https://raw.githubusercontent.com/Stormwind99/FoodFunk/master
 <iframe src="https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg">
 Example
 </iframe>
+
+<figure class="video_container">
+  <iframe src="https://raw.githubusercontent.com/Stormwind99/FoodFunk/master/other/configuration/foodfunk.cfg"></iframe>
+</figure>
