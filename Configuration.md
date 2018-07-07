@@ -16,7 +16,7 @@ The mod come pre-configured with default settings - so configuration is only nee
 
 * Left column - the TileEntity registration name for the container Block's TileEntity (which is sometimes different from the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs)) for the setting.
    * If you don't know the TileEntity registration name, you can use the [Daring Debug](https://minecraft.curseforge.com/projects/daring-debug) mod to view it on the F3 debug screen.
-   * Forge ore dictionary names are supported.  For example, `record` matches all music record items.
+   * Forge ore dictionary names are supported.  For example, `chestWood` matches all wooden chests.
 * Right column - the preserving ratio of the container.  Contents will rot normally at 0, half speed at 50, and never at 100.
 
 ## Rotting config
