@@ -14,9 +14,8 @@ The mod come pre-configured with default settings - so configuration is only nee
 ![Preserving config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving.png)
 ![Preserving ratio config](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/config-preserving-ratio.png)
 
-* Left column - the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs) for the setting.  
-   * The special `minecraft:food` entry will apply to all food (ItemFood instances) that aren't matched by another entry.
-   * Metadata specifiers are supported.  For example, `minecraft:dye@4` matches Lapis Lazuli
+* Left column - the TileEntity registration name for the container Block's TileEntity (which is sometimes different from the [item id](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs)) for the setting.
+   * If you don't know the TileEntity registration name, you can use the [Daring Debug](https://minecraft.curseforge.com/projects/daring-debug) mod to view it on the F3 debug screen.
    * Forge ore dictionary names are supported.  For example, `record` matches all music record items.
 * Right column - the preserving ratio of the container.  Contents will rot normally at 0, half speed at 50, and never at 100.
 
