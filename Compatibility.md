@@ -4,6 +4,9 @@ In addition to the included [Esky](Esky) and [Freezer](Freezer), preserving cont
  * [Cooking for Blockheads](https://minecraft.curseforge.com/projects/cooking-for-blockheads)
  * [MrCrayfish's Furniture Mod](https://minecraft.curseforge.com/projects/mrcrayfish-furniture-mod)
 
+Other mods with compatibility include:
+ * [Food Funk](https://github.com/Stormwind99/FoodFunk)
+
 If you find more mods with appropriate items, submit an [issue](https://github.com/Stormwind99/FoodFunk/issues) with the item ids to request adding them to the defaults.
 
 ![Compatible mods](https://github.com/Stormwind99/FoodFunk/raw/master/other/screenshots/compatibility.png)
