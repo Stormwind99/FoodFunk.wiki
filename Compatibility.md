@@ -5,7 +5,7 @@ In addition to the included [Esky](Esky) and [Freezer](Freezer), preserving cont
  * [MrCrayfish's Furniture Mod](https://minecraft.curseforge.com/projects/mrcrayfish-furniture-mod)
 
 Other mods with compatibility include:
- * [Food Funk](https://github.com/Stormwind99/FoodFunk)
+ * [Composter](https://github.com/Stormwind99/Composter)
 
 If you find more mods with appropriate items, submit an [issue](https://github.com/Stormwind99/FoodFunk/issues) with the item ids to request adding them to the defaults.
 
