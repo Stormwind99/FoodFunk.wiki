@@ -10,4 +10,6 @@
 * [Configuration](Configuration)
   * [Configuration file](Configuration-file)
 * [Compatibility](Compatibility)
+* [Contributing](Contributing)
+  * [Test Plan](Test-Plan)
 * [Credits](Credits)
