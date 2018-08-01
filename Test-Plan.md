@@ -29,6 +29,27 @@
    - [ ] Things harvested, crafted, or obtained in those dimensions have the proper dimension-specific rot expirations
    - [ ] Moving between dimensions changes inventory's itemstack rot expirations appropriately
       - [ ] Moving to another dimension and back to starting dimension results in approximately-unchanged rot expiration
+- [ ] Configuration
+   - [ ] Enabling and disabling rot works
+   - [ ] Ticks between eval works
+   - [ ] Modifiers work
+      - [ ] Preserving identifiers and ratios work
+      - [ ] Dimension ids and ratios work 
+   - [ ] Rotting
+      - [ ] Changing chunking percentage works
+      - [ ] Disabling and enabling replace melons works
+      - [ ] Days to rot identifiers and days work
+      - [ ] Rotten id identifiers work
+         - [ ] Rot item type specifiers work
+            - [ ] ```scope:item@meta```
+            - [ ] ```scope:item```
+            - [ ] ```oreDictName```
+            - [ ] ```entityName```
+            - [ ] ```tileEntityResourceLocation```
+            - [ ] ```classNames``` (if class names enabled in config)
+            - [ ] ```minecraft:food```
+            - [ ] ```entity:spider```
+            - [ ] ```entity:player``` 
 - [ ] Client/Server
    - [ ] Test plan passes in single player mode
    - [ ] Test plan passes in client/server mode
