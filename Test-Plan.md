@@ -10,6 +10,8 @@
    - [ ] ItemStack in inventory changes to rot thing when rots
    - [ ] TileEntity/Block in world changes to rot thing when rots
    - [ ] Entity changes to rot thing when rots (like EntityItem)
+   - [ ] Player can eat rot with chance to get sick
+   - [ ] Player can drink spoiled milk with chance to get sick
 - [ ] Preserving
    - [ ] Rot progression slows the appropriate amount for the preserving container for contained ItemStacks
    - [ ] Rot does not advance on ItemStacks in a 100% preserving container
