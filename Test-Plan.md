@@ -15,9 +15,14 @@
    - [ ] Rot does not advance on ItemStacks in a 100% preserving container
    - [ ] ItemStack turns to rot item when it rots in a < 100% preserving container
    - [ ] If player is a preserving container, then items in player inventory are preserved and tooltips reflect preserved rot state and expiration properly
+- [ ] Stacking
+   - [ ] ItemStacks with same rot expiration can be stacked
+   - [ ] ItemStacks with different rot expiration can't be stacked
+   - [ ] New ItemStacks created near same time can be stacked (due to time chunking, defaults to 1% in config)
 - [ ] Harvesting and Crafting
-   - [ ] Harvesting a rottable item which yields rottable things expire no later than the harvested item
+   - [ ] Harvesting a rottable item which yields rottable things that expire no later than the harvested item
    - [ ] Merging any rottable ingredients into a new rottable item has expiration no later than oldest ingredient
+   - [ ] Placing a rottable item in world as a rottable tileentity/block keeps the expiration date
 - [ ] Dimensions
    - [ ] Rot is faster in the Nether (50% default configuration)
    - [ ] Rot doesn't happen in the End
@@ -27,3 +32,6 @@
 - [ ] Client/Server
    - [ ] Test plan passes in single player mode
    - [ ] Test plan passes in client/server mode
+- [ ] Compatibility
+   - [ ] Other mod's items can be made rottable in config and work as above
+   - [ ] Other mod's containers can be made preserving containers in config and work as above
