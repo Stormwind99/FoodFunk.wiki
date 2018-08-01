@@ -48,7 +48,7 @@
             - [ ] ```oreDictName```
             - [ ] ```entityName```
             - [ ] ```tileEntityResourceLocation```
-            - [ ] ```classNames``` (if class names enabled in config)
+            - [ ] ```classNames``` (if class names enabled in WumpleUtil config)
             - [ ] ```minecraft:food```
             - [ ] ```entity:spider```
             - [ ] ```entity:player``` 
