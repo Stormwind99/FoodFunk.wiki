@@ -1,0 +1,29 @@
+- [ ] New things
+   - [ ] Non-rottable things don't have rot cap
+   - [ ] Rottable things have rot cap
+      - [ ] ItemStack 
+      - [ ] TileEntity
+      - [ ] Entity
+- [ ] Rotting
+   - [ ] Rot tooltip on client shows close approximation of actual rot state, and advances over time
+   - [ ] ItemStack in container (like chest and crafting grid) changes to rot thing when rots
+   - [ ] ItemStack in inventory changes to rot thing when rots
+   - [ ] TileEntity/Block in world changes to rot thing when rots
+   - [ ] Entity changes to rot thing when rots (like EntityItem)
+- Preserving
+   - [ ] Rot progression slows the appropriate amount for the preserving container for contained ItemStacks
+   - [ ] Rot does not advance on ItemStacks in a 100% preserving container
+   - [ ] ItemStack turns to rot item when it rots in a < 100% preserving container
+   - [ ] If player is a preserving container, then items in player inventory are preserved and tooltips reflect preserved rot state and expiration properly
+- [ ] Harvesting and Crafting
+   - [ ] Harvesting a rottable item which yields rottable things expire no later than the harvested item
+   - [ ] Merging any rottable ingredients into a new rottable item has expiration no later than oldest ingredient
+- [ ] Dimensions
+   - [ ] Rot is faster in the Nether (50% default configuration)
+   - [ ] Rot doesn't happen in the End
+   - [ ] Things harvested, crafted, or obtained in those dimensions have the proper dimension-specific rot expirations
+   - [ ] Moving between dimensions changes inventory's itemstack rot expirations appropriately
+      - [ ] Moving to another dimension and back to starting dimension results in approximately-unchanged rot expiration
+- [ ] Client/Server
+   - [ ] Test plan passes in single player mode
+   - [ ] Test plan passes in client/server mode
