@@ -8,7 +8,7 @@
    - [ ] Rot tooltip on client shows close approximation of actual rot state, and advances over time
    - [ ] ItemStack in container (like chest and crafting grid) changes to rot thing when rots
    - [ ] ItemStack in inventory changes to rot thing when rots
-   - [ ] TileEntity/Block in world changes to rot thing when rots
+   - [ ] TileEntity/Block in world changes to rot thing when rots (includes melon and pumpkin)
    - [ ] Entity changes to rot thing when rots (like EntityItem)
    - [ ] Player can eat rot with chance to get sick
    - [ ] Player can drink spoiled milk with chance to get sick
