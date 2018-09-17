@@ -4,7 +4,7 @@
 * Items, Blocks, and Recipes
   * [Rotten food](Rotten-food)
   * [Spoiled milk](Spoiled-milk)
-  * [Esky](Esky) or [Larder Box](Larder_Box)
+  * [Esky](Esky) or [Larder Box](Larder-box)
   * [Freezer](Freezer) or [Icebox](Icebox)
   * [Composting bin](Composting-bin)
 * [Configuration](Configuration)
